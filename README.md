@@ -62,72 +62,72 @@ The global **Log Management** market is valued at approximately **$3.7B–$4.4B*
 
 ## 🔓 Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[MinIO (`minio/minio`)](https://github.com/minio/minio)** [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
+- **[MinIO (`minio/minio`)](https://github.com/minio/minio)** [![GitHub_Stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
   High-performance S3-compatible object storage supporting SEC 17a-4(f) compliant immutable WORM retention buckets for tamper-proof long-term audit log archival.
 
-- **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   Enterprise open-source Identity and Access Management (IAM) featuring built-in login/admin audit event logs and identity event listeners.
 
-- **[Grafana Loki (`grafana/loki`)](https://github.com/grafana/loki)** [![GitHub stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
+- **[Grafana Loki (`grafana/loki`)](https://github.com/grafana/loki)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
   Horizontally scalable, label-indexed open-source log aggregation system ideal for retaining high-volume Kubernetes, application, and cloud audit logs in object storage.
 
-- **[osquery (`osquery/osquery`)](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+- **[osquery (`osquery/osquery`)](https://github.com/osquery/osquery)** [![GitHub_Stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
   SQL-powered OS instrumentation logging user logins, sudo commands, process executions, and host configuration changes.
 
-- **[OpenObserve (`openobserve/openobserve`)](https://github.com/openobserve/openobserve)** [![GitHub stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
+- **[OpenObserve (`openobserve/openobserve`)](https://github.com/openobserve/openobserve)** [![GitHub_Stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
   High-performance, Rust-based open-source log and observability platform storing massive audit log volumes cost-effectively on S3-compatible object storage.
 
-- **[Vector (`vectordotdev/vector`)](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+- **[Vector (`vectordotdev/vector`)](https://github.com/vectordotdev/vector)** [![GitHub_Stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
   High-performance, Rust-based observability data pipeline for collecting, transforming, redacting PII, and routing audit logs across sinks.
 
-- **[Teleport Community Edition (`gravitational/teleport`)](https://github.com/gravitational/teleport)** [![GitHub stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
+- **[Teleport Community Edition (`gravitational/teleport`)](https://github.com/gravitational/teleport)** [![GitHub_Stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
   Open-source zero-trust infrastructure access platform generating structured JSON audit logs and full session recordings across SSH, Kubernetes, databases, and web apps.
 
-- **[Wazuh (`wazuh/wazuh`)](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh (`wazuh/wazuh`)](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   Unified open-source XDR and SIEM platform featuring File Integrity Monitoring (FIM), auditd log ingestion, and pre-built PCI-DSS, GDPR, HIPAA, and SOC 2 compliance views.
 
-- **[ZITADEL (`zitadel/zitadel`)](https://github.com/zitadel/zitadel)** [![GitHub stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
+- **[ZITADEL (`zitadel/zitadel`)](https://github.com/zitadel/zitadel)** [![GitHub_Stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
   Cloud-native identity infrastructure with an immutable, event-sourced audit trail for every authentication and administrative action.
 
-- **[Logstash (`elastic/logstash`)](https://github.com/elastic/logstash)** [![GitHub stars](https://img.shields.io/github/stars/elastic/logstash?style=social&color=white)](https://github.com/elastic/logstash/stargazers)  
+- **[Logstash (`elastic/logstash`)](https://github.com/elastic/logstash)** [![GitHub_Stars](https://img.shields.io/github/stars/elastic/logstash?style=social&color=white)](https://github.com/elastic/logstash/stargazers)  
   Server-side log processing pipeline with rich Grok/JSON parsing filters and multi-destination audit log routing.
 
-- **[Bytebase (`bytebase/bytebase`)](https://github.com/bytebase/bytebase)** [![GitHub stars](https://img.shields.io/github/stars/bytebase/bytebase?style=social&color=white)](https://github.com/bytebase/bytebase/stargazers)  
+- **[Bytebase (`bytebase/bytebase`)](https://github.com/bytebase/bytebase)** [![GitHub_Stars](https://img.shields.io/github/stars/bytebase/bytebase?style=social&color=white)](https://github.com/bytebase/bytebase/stargazers)  
   Database DevOps and CI/CD platform maintaining searchable database audit logs of every schema migration, SQL query execution, and data export.
 
-- **[OpenSearch (`opensearch-project/OpenSearch`)](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+- **[OpenSearch (`opensearch-project/OpenSearch`)](https://github.com/opensearch-project/OpenSearch)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
   Apache 2.0 open-source search and log analytics suite featuring built-in compliance audit logging, fine-grained RBAC, field masking, and S3 searchable snapshots.
 
-- **[Falco (`falcosecurity/falco`)](https://github.com/falcosecurity/falco)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
+- **[Falco (`falcosecurity/falco`)](https://github.com/falcosecurity/falco)** [![GitHub_Stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
   CNCF graduated runtime security and audit engine streaming real-time Kubernetes API Audit Logs and Linux syscall events for compliance and threat detection.
 
-- **[immudb (`codenotary/immudb`)](https://github.com/codenotary/immudb)** [![GitHub stars](https://img.shields.io/github/stars/codenotary/immudb?style=social&color=white)](https://github.com/codenotary/immudb/stargazers)  
+- **[immudb (`codenotary/immudb`)](https://github.com/codenotary/immudb)** [![GitHub_Stars](https://img.shields.io/github/stars/codenotary/immudb?style=social&color=white)](https://github.com/codenotary/immudb/stargazers)  
   Lightweight, high-speed open-source immutable database built with cryptographic Merkle tree verification—purpose-built for tamper-proof compliance audit logs.
 
-- **[Fluent Bit (`fluent/fluent-bit`)](https://github.com/fluent/fluent-bit)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
+- **[Fluent Bit (`fluent/fluent-bit`)](https://github.com/fluent/fluent-bit)** [![GitHub_Stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
   Lightweight, high-throughput log processor and forwarder for Linux, containers, and Kubernetes audit logs.
 
-- **[Graylog Open (`Graylog2/graylog2-server`)](https://github.com/Graylog2/graylog2-server)** [![GitHub stars](https://img.shields.io/github/stars/Graylog2/graylog2-server?style=social&color=white)](https://github.com/Graylog2/graylog2-server/stargazers)  
+- **[Graylog Open (`Graylog2/graylog2-server`)](https://github.com/Graylog2/graylog2-server)** [![GitHub_Stars](https://img.shields.io/github/stars/Graylog2/graylog2-server?style=social&color=white)](https://github.com/Graylog2/graylog2-server/stargazers)  
   Scalable open-source log management platform supporting structured audit log pipelines, role-based access control, retention policies, and compliance reporting.
 
-- **[OpenTelemetry Collector (`open-telemetry/opentelemetry-collector`)](https://github.com/open-telemetry/opentelemetry-collector)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers)  
+- **[OpenTelemetry Collector (`open-telemetry/opentelemetry-collector`)](https://github.com/open-telemetry/opentelemetry-collector)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers)  
   Vendor-agnostic telemetry pipeline for receiving, processing, and exporting structured audit logs alongside traces and metrics.
 
-- **[CISO Assistant (`intuitem/ciso-assistant-community`)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
+- **[CISO Assistant (`intuitem/ciso-assistant-community`)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub_Stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
   Modern open-source GRC platform (Vanta/Drata alternative) centralizing compliance evidence, audit trails, risk assessments, and control mappings for SOC 2 and ISO 27001.
 
-- **[Google Trillian (`google/trillian`)](https://github.com/google/trillian)** [![GitHub stars](https://img.shields.io/github/stars/google/trillian?style=social&color=white)](https://github.com/google/trillian/stargazers)  
+- **[Google Trillian (`google/trillian`)](https://github.com/google/trillian)** [![GitHub_Stars](https://img.shields.io/github/stars/google/trillian?style=social&color=white)](https://github.com/google/trillian/stargazers)  
   Open-source transparent, highly scalable, and cryptographically verifiable append-only log backed by Merkle trees (powering Certificate Transparency and Sigstore).
 
-- **[pgAudit (`pgaudit/pgaudit`)](https://github.com/pgaudit/pgaudit)** [![GitHub stars](https://img.shields.io/github/stars/pgaudit/pgaudit?style=social&color=white)](https://github.com/pgaudit/pgaudit/stargazers)  
+- **[pgAudit (`pgaudit/pgaudit`)](https://github.com/pgaudit/pgaudit)** [![GitHub_Stars](https://img.shields.io/github/stars/pgaudit/pgaudit?style=social&color=white)](https://github.com/pgaudit/pgaudit/stargazers)  
   Official open-source PostgreSQL Audit Extension providing detailed session and object-level audit logging required for financial, healthcare, and government compliance.
 
-- **[Sigstore Rekor (`sigstore/rekor`)](https://github.com/sigstore/rekor)** [![GitHub stars](https://img.shields.io/github/stars/sigstore/rekor?style=social&color=white)](https://github.com/sigstore/rekor/stargazers)  
+- **[Sigstore Rekor (`sigstore/rekor`)](https://github.com/sigstore/rekor)** [![GitHub_Stars](https://img.shields.io/github/stars/sigstore/rekor?style=social&color=white)](https://github.com/sigstore/rekor/stargazers)  
   Open-source immutable, tamper-resistant transparency log storing cryptographic metadata and attestations for software build, release, and deployment audit trails.
 
-- **[Open Cybersecurity Schema Framework (`ocsf/ocsf-schema`)](https://github.com/ocsf/ocsf-schema)** [![GitHub stars](https://img.shields.io/github/stars/ocsf/ocsf-schema?style=social&color=white)](https://github.com/ocsf/ocsf-schema/stargazers)  
+- **[Open Cybersecurity Schema Framework (`ocsf/ocsf-schema`)](https://github.com/ocsf/ocsf-schema)** [![GitHub_Stars](https://img.shields.io/github/stars/ocsf/ocsf-schema?style=social&color=white)](https://github.com/ocsf/ocsf-schema/stargazers)  
   Vendor-neutral open schema standardizing audit and security log formats across platforms.
 
 ---
